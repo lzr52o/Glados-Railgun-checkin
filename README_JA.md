@@ -453,11 +453,16 @@ Windows PowerShellでは `$env:GLADOS_COOKIES='[...]'` を使います。
 
 このプロジェクトが役に立ったら、⭐ Starをお願いします。
 
-## 🙏 謝辞
+## 🙏 謝辞とライセンス（クレジット）
 
-本リポジトリに収録されているスクリプトとモジュールは、以下の原作者によるものです。ご尽力に感謝します：
+本プロジェクトは [Devilstore/Glados-Railgun-checkin](https://github.com/Devilstore/Glados-Railgun-checkin) の改変版です。原作者と元のプロジェクトは以下のとおりで、本リポジトリの変更はこれを基に行われています：
 
-[Devilstore](https://github.com/Devilstore)
+| アバター | 作者 | アップストリーム | ライセンス |
+|---|---|---|---|
+| <img src="https://github.com/Devilstore.png?size=64" width="32" height="32" alt="Devilstore"> | [Devilstore](https://github.com/Devilstore) | [Devilstore/Glados-Railgun-checkin](https://github.com/Devilstore/Glados-Railgun-checkin) | MIT |
+
+元のプロジェクトは MIT ライセンスで公開されており、本リポジトリも MIT ライセンスを継承して公開されています。著作権表示とライセンス全文は [LICENSE](./LICENSE) をご覧ください。
+
 
 ## ⚠️ 免責事項
 
