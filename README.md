@@ -453,14 +453,18 @@ Windows PowerShell 用 `$env:GLADOS_COOKIES='[...]'`。
 
 如果这个项目对你有帮助，欢迎点个 ⭐ Star。
 
-## 🙏 致谢
+## 🙏 致谢与协议（署名）
 
-本库收录的脚本与模块均来自以下原作者，感谢他们的辛苦付出：
+本项目是 [Devilstore/Glados-Railgun-checkin](https://github.com/Devilstore/Glados-Railgun-checkin) 的改版，原作者与原项目如下，本仓改动在此基础上进行：
 
-[Devilstore](https://github.com/Devilstore)
+| 头像 | 作者 | 上游 | 协议 |
+|---|---|---|---|
+| <img src="https://github.com/Devilstore.png?size=64" width="32" height="32" alt="Devilstore"> | [Devilstore](https://github.com/Devilstore) | [Devilstore/Glados-Railgun-checkin](https://github.com/Devilstore/Glados-Railgun-checkin) | MIT |
+
+原项目以 MIT 协议发布，本仓按 MIT 协议继承发布，版权声明与协议全文见 [LICENSE](./LICENSE)。
 
 ## ⚠️ 免责声明
 
-本库仅供个人学习交流使用，所有脚本与模块的版权归原作者所有；禁止转载、搬运、镜像、二次分发与商用；禁止去除原作者信息；如有侵权请通过 Telegram 私聊机器人 [@ccccccccoBot](https://t.me/ccccccccoBot) 联系删除。
+本项目按 MIT 协议发布（见 LICENSE），使用时须保留原版权声明；如有侵权请通过 Telegram 私聊机器人 [@ccccccccoBot](https://t.me/ccccccccoBot) 联系删除。
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=GLaDOS+%E8%87%AA%E5%8A%A8%E7%AD%BE%E5%88%B0&fontSize=24&fontColor=ffffff)
